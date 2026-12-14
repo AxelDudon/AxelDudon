@@ -20,12 +20,6 @@ Un labyrinthe en réalité augmentée sur téléphone, **jouable avec ou sans la
 - Test utilisateur avec un proche malvoyant
 - Commandes au choix : doigt, joystick, inclinaison ou manette
 
-### Cantec · *TypeScript, Node.js · 2026, en équipe*
-Une **table musicale collaborative**, tactile et tangible, pour composer à plusieurs.
-- Gestes multitouch et objets à manipuler sur la table
-- Tests utilisateurs avec la méthode du Magicien d'Oz
-- En cours : téléphones et tablette d'encadrant connectés à la table
-
 ### Analyse vidéo de matchs de football · *Python, YOLOv8 · Grenade, 2026, à 4*
 Détection et suivi des joueurs et du ballon (mAP@50 de 0,82), comparaison avec Faster R-CNN et SSD, suivi ByteTrack et vue du terrain par homographie.
 
@@ -42,6 +36,7 @@ Deux scènes 3D éducatives pour des travaux pratiques de chimie et de manipulat
 | **Khet Online** | Jeu de stratégie en ligne, à 3 : multijoueur, IA, classement. Ma part : interface et usage sur mobile. | JavaScript, Node.js, Docker |
 | [**Visualisation de données**](https://github.com/raph0603/data-visu-GTD) | Exploration interactive de la Global Terrorism Database, en équipe. Ma vue : la carte. | TypeScript, D3.js |
 | **Shawarmagic** *(en cours)* | Borne de commande à interface adaptative : personas, maquettes scénarisées. | TypeScript |
+| **Cantec** | Table musicale tactile et tangible à 4 : multitouch, Magicien d'Oz, tests. | TypeScript |
 | **Guide de musée mobile** | Visite de musée avec réglages d'accessibilité : lecteur d'écran, retour haptique, langue. | Flutter |
 | [**Population espagnole**](https://github.com/raido5/practica-poblacion) | Traitement de données démographiques, tableaux et graphiques en HTML. | Python |
 
