@@ -4,9 +4,9 @@
 
 Élève ingénieur en 5ᵉ année à Polytech Nice Sophia (majeure IHM). Je conçois et développe des **sites web, des applications mobiles**, des expériences en réalité virtuelle et des jeux, avec la même exigence : que tout le monde puisse les utiliser, y compris sans la vue.
 
-**🔎 Je cherche un stage de fin d'études de 6 mois, à partir de février 2027.**
+**🔎 Je cherche un stage de fin d'études de 6 mois, à partir de mars 2027.**
 
-> *Final-year computer engineering student (HCI major) looking for a 6-month internship from February 2027, in web and mobile apps, XR, interaction design and accessibility.*
+> *Final-year computer engineering student (HCI major) looking for a 6-month internship from March 2027, in web and mobile apps, XR, interaction design and accessibility.*
 
 📫 [axel.dudon2@gmail.com](mailto:axel.dudon2@gmail.com)
 
