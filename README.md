@@ -10,9 +10,9 @@
 
 📫 [axel.dudon2@gmail.com](mailto:axel.dudon2@gmail.com)
 
----
-
 <a name="sommaire"></a>
+
+---
 
 ## 🧭 Sommaire
 
@@ -21,45 +21,45 @@
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
-      <a href="#evryone"><img src="assets/vignettes/evryone.jpg" alt="eVRyone can play!"></a><br>
-      <a href="#evryone"><b>eVRyone can play!</b></a><br>
+      <a href="#user-content-evryone"><img src="assets/vignettes/evryone.jpg" alt="eVRyone can play!"></a><br>
+      <a href="#user-content-evryone"><b>eVRyone can play!</b></a><br>
       <sub>♿ Jouer avec ou sans la vue</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="#khet"><img src="assets/vignettes/khet.jpg" alt="Khet Online"></a><br>
-      <a href="#khet"><b>Khet Online</b></a><br>
+      <a href="#user-content-khet"><img src="assets/vignettes/khet.jpg" alt="Khet Online"></a><br>
+      <a href="#user-content-khet"><b>Khet Online</b></a><br>
       <sub>💻 Jeu en ligne, web et mobile</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="#cantec"><img src="assets/vignettes/cantec.jpg" alt="Cantec"></a><br>
-      <a href="#cantec"><b>Cantec</b></a><br>
+      <a href="#user-content-cantec"><img src="assets/vignettes/cantec.jpg" alt="Cantec"></a><br>
+      <a href="#user-content-cantec"><b>Cantec</b></a><br>
       <sub>🎵 Table tactile musicale à plusieurs</sub>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top">
-      <a href="#alchemy"><img src="assets/vignettes/alchemy.jpg" alt="Alchemy Lab"></a><br>
-      <a href="#alchemy"><b>Alchemy Lab</b></a><br>
+      <a href="#user-content-alchemy"><img src="assets/vignettes/alchemy.jpg" alt="Alchemy Lab"></a><br>
+      <a href="#user-content-alchemy"><b>Alchemy Lab</b></a><br>
       <sub>🥽 Chimie en réalité virtuelle</sub>
     </td>
     <td align="center" valign="top">
-      <a href="#football"><img src="assets/vignettes/football.jpg" alt="Analyse vidéo de football"></a><br>
-      <a href="#football"><b>Analyse de matchs</b></a><br>
+      <a href="#user-content-football"><img src="assets/vignettes/football.jpg" alt="Analyse vidéo de football"></a><br>
+      <a href="#user-content-football"><b>Analyse de matchs</b></a><br>
       <sub>👁️ Vision par ordinateur</sub>
     </td>
     <td align="center" valign="top">
-      <a href="#dataviz"><img src="assets/vignettes/gtd.jpg" alt="Visualisation de données"></a><br>
-      <a href="#dataviz"><b>Visualisation de données</b></a><br>
+      <a href="#user-content-dataviz"><img src="assets/vignettes/gtd.jpg" alt="Visualisation de données"></a><br>
+      <a href="#user-content-dataviz"><b>Visualisation de données</b></a><br>
       <sub>📊 Atlas interactif en D3.js</sub>
     </td>
   </tr>
 </table>
 
-**Aussi :** [🏔️ Détecteur d'avalanche](#dva) · [🔬 Recherche et expérience](#recherche) · [🛠️ Compétences](#competences) · [🌍 À l'international](#international) · [🎨 Côté artistique](#art) · [🎓 Formation](#formation)
-
----
+**Aussi :** [🏔️ Détecteur d'avalanche](#user-content-dva) · [🔬 Recherche et expérience](#user-content-recherche) · [🛠️ Compétences](#user-content-competences) · [🌍 À l'international](#user-content-international) · [🎨 Côté artistique](#user-content-art) · [🎓 Formation](#user-content-formation)
 
 <a name="evryone"></a>
+
+---
 
 ## ♿ eVRyone can play!
 
@@ -91,11 +91,11 @@ flowchart LR
 **Ma part :** la base du jeu (niveaux, brouillard de guerre, commandes interchangeables), les menus parlés et le guidage sonore, la direction artistique « temple » et les interfaces.
 **Testé** avec un proche malvoyant.
 
-<p align="right"><a href="#sommaire">↑ Retour au sommaire</a></p>
-
----
+<p align="right"><a href="#user-content-sommaire">↑ Retour au sommaire</a></p>
 
 <a name="khet"></a>
+
+---
 
 ## 💻 Khet Online
 
@@ -120,11 +120,11 @@ flowchart LR
 
 **Ma part :** l'interface mobile (navigation, écrans de jeu, profil, tutoriel, notifications), l'application Android avec Capacitor, l'animation du laser, les quêtes et les niveaux du profil, le chat intégré aux parties.
 
-<p align="right"><a href="#sommaire">↑ Retour au sommaire</a></p>
-
----
+<p align="right"><a href="#user-content-sommaire">↑ Retour au sommaire</a></p>
 
 <a name="cantec"></a>
+
+---
 
 ## 🎵 Cantec
 
@@ -155,11 +155,11 @@ flowchart LR
 
 **Ma part :** le pavé de percussions sur téléphone, le parcours de leçon sur la table, les retours visuels sous les mains et le lancement de morceaux depuis la tablette.
 
-<p align="right"><a href="#sommaire">↑ Retour au sommaire</a></p>
-
----
+<p align="right"><a href="#user-content-sommaire">↑ Retour au sommaire</a></p>
 
 <a name="alchemy"></a>
+
+---
 
 ## 🥽 Alchemy Lab
 
@@ -188,11 +188,11 @@ flowchart LR
 
 **Ma part :** les postes de travail et leurs gestes (remuer en cercles, broyer, chauffer).
 
-<p align="right"><a href="#sommaire">↑ Retour au sommaire</a></p>
-
----
+<p align="right"><a href="#user-content-sommaire">↑ Retour au sommaire</a></p>
 
 <a name="football"></a>
+
+---
 
 ## ⚽ Analyse vidéo de matchs de football
 
@@ -214,11 +214,11 @@ flowchart LR
 | Faster R-CNN | 0,75 | 8 |
 | SSD | 0,27 | 56 |
 
-<p align="right"><a href="#sommaire">↑ Retour au sommaire</a></p>
-
----
+<p align="right"><a href="#user-content-sommaire">↑ Retour au sommaire</a></p>
 
 <a name="dataviz"></a>
+
+---
 
 ## 📊 Visualisation de données : l'Atlas du terrorisme
 
@@ -233,11 +233,11 @@ flowchart LR
 
 **Ma part :** l'interface commune aux trois vues (mise en page adaptée à la fenêtre, barre de contexte, frise temporelle), la navigation au clavier entre les incidents de la carte, et la mise en page des vues flux et classement.
 
-<p align="right"><a href="#sommaire">↑ Retour au sommaire</a></p>
-
----
+<p align="right"><a href="#user-content-sommaire">↑ Retour au sommaire</a></p>
 
 <a name="dva"></a>
+
+---
 
 ## 🏔️ Détecteur de victimes d'avalanche
 
@@ -252,11 +252,11 @@ flowchart LR
     D -- position --> T["Téléphone"]
 ```
 
-<p align="right"><a href="#sommaire">↑ Retour au sommaire</a></p>
-
----
+<p align="right"><a href="#user-content-sommaire">↑ Retour au sommaire</a></p>
 
 <a name="recherche"></a>
+
+---
 
 ## 🔬 Recherche et expérience
 
@@ -312,4 +312,4 @@ Dessin, photo et vidéo, animation.
 
 **Et aussi :** trail (GR20, 2024), karaté (ceinture noire, 11 ans), permis B.
 
-<p align="right"><a href="#sommaire">↑ Retour au sommaire</a></p>
+<p align="right"><a href="#user-content-sommaire">↑ Retour au sommaire</a></p>
