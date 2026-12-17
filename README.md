@@ -10,7 +10,7 @@
 
 📫 [axel.dudon2@gmail.com](mailto:axel.dudon2@gmail.com)
 
-<a name="sommaire"></a>
+<a name="sommaire"></a><br><br>
 
 ---
 
@@ -57,7 +57,7 @@
 
 **Aussi :** [🏔️ Détecteur d'avalanche](#user-content-dva) · [🔬 Recherche et expérience](#user-content-recherche) · [🛠️ Compétences](#user-content-competences) · [🌍 À l'international](#user-content-international) · [🎨 Côté artistique](#user-content-art) · [🎓 Formation](#user-content-formation)
 
-<a name="evryone"></a>
+<a name="evryone"></a><br><br>
 
 ---
 
@@ -93,7 +93,7 @@ flowchart LR
 
 <p align="right"><a href="#user-content-sommaire">↑ Retour au sommaire</a></p>
 
-<a name="khet"></a>
+<a name="khet"></a><br><br>
 
 ---
 
@@ -122,7 +122,7 @@ flowchart LR
 
 <p align="right"><a href="#user-content-sommaire">↑ Retour au sommaire</a></p>
 
-<a name="cantec"></a>
+<a name="cantec"></a><br><br>
 
 ---
 
@@ -157,7 +157,7 @@ flowchart LR
 
 <p align="right"><a href="#user-content-sommaire">↑ Retour au sommaire</a></p>
 
-<a name="alchemy"></a>
+<a name="alchemy"></a><br><br>
 
 ---
 
@@ -190,7 +190,7 @@ flowchart LR
 
 <p align="right"><a href="#user-content-sommaire">↑ Retour au sommaire</a></p>
 
-<a name="football"></a>
+<a name="football"></a><br><br>
 
 ---
 
@@ -216,7 +216,7 @@ flowchart LR
 
 <p align="right"><a href="#user-content-sommaire">↑ Retour au sommaire</a></p>
 
-<a name="dataviz"></a>
+<a name="dataviz"></a><br><br>
 
 ---
 
@@ -235,7 +235,7 @@ flowchart LR
 
 <p align="right"><a href="#user-content-sommaire">↑ Retour au sommaire</a></p>
 
-<a name="dva"></a>
+<a name="dva"></a><br><br>
 
 ---
 
@@ -254,7 +254,7 @@ flowchart LR
 
 <p align="right"><a href="#user-content-sommaire">↑ Retour au sommaire</a></p>
 
-<a name="recherche"></a>
+<a name="recherche"></a><br><br>
 
 ---
 
@@ -267,7 +267,7 @@ flowchart LR
 - **Thales Alenia Space, Cannes** · *juillet 2023* · stage : banc de test solaire
 - **McDonald's** · *2024 – 2025* · employé polyvalent, travail en équipe
 
-<a name="competences"></a>
+<a name="competences"></a><br><br>
 
 ## 🛠️ Compétences
 
@@ -281,7 +281,7 @@ flowchart LR
 | **Embarqué et systèmes** | Arduino, ROS, Linux, C |
 | **Outils** | Git, Docker, Blender, Android Studio |
 
-<a name="international"></a>
+<a name="international"></a><br><br>
 
 ## 🌍 À l'international
 
@@ -292,7 +292,7 @@ flowchart LR
 
 **Langues :** français (maternelle) · anglais B2, TOEIC 880 · espagnol B1 · japonais et chinois (notions)
 
-<a name="art"></a>
+<a name="art"></a><br><br>
 
 ## 🎨 Côté artistique
 
@@ -302,7 +302,7 @@ Dessin, photo et vidéo, animation.
 
 <img src="assets/concours-photo-polytech-2026.jpg" alt="Silhouette de dos, bras ouverts, face à un grand amas de drapeaux de prières à Yushu" width="640">
 
-<a name="formation"></a>
+<a name="formation"></a><br><br>
 
 ## 🎓 Formation
 
