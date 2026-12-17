@@ -12,24 +12,60 @@
 
 ---
 
-## 💻 Applications et sites web
+<a name="sommaire"></a>
 
-| Projet | Ce que c'est | Technologies |
-|---|---|---|
-| **Khet Online**<br>*à 3 · 2026* | Un site de jeu de stratégie complet : comptes, parties en ligne en temps réel, classement, amis et messagerie, adversaire IA.<br>**Ma part :** l'interface et l'ergonomie sur mobile. | JavaScript, Node.js, Docker |
-| [**Visualisation de données**](https://github.com/raph0603/data-visu-GTD)<br>*en équipe · 2026* | Un site pour explorer la Global Terrorism Database à travers quatre vues liées : carte, atlas, classement et flux.<br>**Ma vue :** la carte. | TypeScript, D3.js, Vite |
-| **Shawarmagic**<br>*en cours* | Une borne de commande dont l'interface s'adapte à la personne : personas, maquettes scénarisées. | TypeScript |
-| **Cantec**<br>*en équipe · 2026* | Une application web pour table tactile et tangible, pour composer de la musique à plusieurs, testée par la méthode du Magicien d'Oz. | TypeScript, Node.js |
-| **Guide de musée mobile**<br>*Grenade* | Une application de visite avec réglages d'accessibilité : lecteur d'écran, retour haptique, langue. | Flutter |
-| [**Population espagnole**](https://github.com/raido5/practica-poblacion)<br>*Grenade · 2025* | Des scripts qui transforment des données démographiques en tableaux et graphiques consultables en HTML. | Python |
+## 🧭 Sommaire
+
+**Cliquez sur un projet pour aller directement à sa description.**
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="#evryone"><img src="assets/vignettes/evryone.jpg" alt="eVRyone can play!"></a><br>
+      <a href="#evryone"><b>eVRyone can play!</b></a><br>
+      <sub>♿ Jouer avec ou sans la vue</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="#khet"><img src="assets/vignettes/khet.jpg" alt="Khet Online"></a><br>
+      <a href="#khet"><b>Khet Online</b></a><br>
+      <sub>💻 Jeu en ligne, web et mobile</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="#cantec"><img src="assets/vignettes/cantec.jpg" alt="Cantec"></a><br>
+      <a href="#cantec"><b>Cantec</b></a><br>
+      <sub>🎵 Table tactile musicale à plusieurs</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <a href="#alchemy"><img src="assets/vignettes/alchemy.jpg" alt="Alchemy Lab"></a><br>
+      <a href="#alchemy"><b>Alchemy Lab</b></a><br>
+      <sub>🥽 Chimie en réalité virtuelle</sub>
+    </td>
+    <td align="center" valign="top">
+      <a href="#football"><img src="assets/vignettes/football.jpg" alt="Analyse vidéo de football"></a><br>
+      <a href="#football"><b>Analyse de matchs</b></a><br>
+      <sub>👁️ Vision par ordinateur</sub>
+    </td>
+    <td align="center" valign="top">
+      <a href="#dataviz"><img src="assets/vignettes/gtd.jpg" alt="Visualisation de données"></a><br>
+      <a href="#dataviz"><b>Visualisation de données</b></a><br>
+      <sub>📊 Atlas interactif en D3.js</sub>
+    </td>
+  </tr>
+</table>
+
+**Aussi :** [🏔️ Détecteur d'avalanche](#dva) · [🔬 Recherche et expérience](#recherche) · [🛠️ Compétences](#competences) · [🌍 À l'international](#international) · [🎨 Côté artistique](#art) · [🎓 Formation](#formation)
 
 ---
 
-## 🎮 Jeux, réalité virtuelle et prototypes
+<a name="evryone"></a>
 
-### 🎮 eVRyone can play! · *Unity, C#, ARCore · 2026, en équipe*
+## ♿ eVRyone can play!
 
-**Un jeu de labyrinthe auquel on joue avec ou sans la vue.** Le joueur voyant voit le labyrinthe sortir de sa table en réalité augmentée. Le joueur non voyant parcourt **le même labyrinthe** sur un écran noir, uniquement au son et au toucher. Les deux peuvent faire la course, chacun sur son téléphone.
+`Unity` `C#` `ARCore` `Android` · *2026 · en équipe de 3*
+
+**Un jeu de labyrinthe auquel on joue avec ou sans la vue.** Le joueur voyant voit le labyrinthe sortir de sa table en réalité augmentée. Le joueur non voyant parcourt **le même labyrinthe** sur un écran noir, uniquement au son et au toucher. Les deux peuvent faire la course, chacun sur son téléphone, à la même vitesse.
 
 <p align="center">
   <img src="assets/evryone-menu-easy.png" alt="Menu d'eVRyone can play! en niveau facile : labyrinthe en pierre avec un chemin lumineux" width="30%">
@@ -55,11 +91,116 @@ flowchart LR
 **Ma part :** la base du jeu (niveaux, brouillard de guerre, commandes interchangeables), les menus parlés et le guidage sonore, la direction artistique « temple » et les interfaces.
 **Testé** avec un proche malvoyant.
 
-### ⚽ Analyse vidéo de matchs de football · *Python · Grenade, 2026, à 4*
+<p align="right"><a href="#sommaire">↑ Retour au sommaire</a></p>
+
+---
+
+<a name="khet"></a>
+
+## 💻 Khet Online
+
+`JavaScript` `Node.js` `Socket.io` `MongoDB` `Docker` `Capacitor` · *2026 · en équipe de 3*
+
+**Un jeu de stratégie au laser jouable en ligne**, revisité en « communisme contre capitalisme ». On déplace ou on tourne une pièce, le laser tire, et la pièce touchée sur une face sans miroir est éliminée.
+
+<img src="assets/khet-partie.jpg" alt="Partie de Khet sur ordinateur : plateau, pièce sélectionnée avec ses déplacements possibles" width="100%">
+
+<p align="center">
+  <img src="assets/khet-mobile-accueil.jpg" alt="Version mobile : écran d'accueil du mode à deux, profil du joueur et barre de navigation" width="30%">
+  <img src="assets/khet-mobile-cadence.jpg" alt="Version mobile : choix de la cadence dans un panneau en bas de l'écran" width="30%">
+  <img src="assets/khet-mobile.jpg" alt="Version mobile : partie à deux, le bandeau de l'adversaire est retourné vers lui" width="30%">
+</p>
+<p align="center"><em>La version mobile : à deux sur un seul téléphone, le bandeau de l'adversaire est retourné pour qu'il le lise face à soi.</em></p>
+
+**Ce que ça fait**
+- Trois façons de jouer : à deux sur le même appareil, contre l'ordinateur (trois niveaux), en ligne avec recherche d'adversaire.
+- Parties chronométrées (1, 3 ou 10 minutes) ou sans limite.
+- Comptes, classement ELO, quêtes et niveaux, amis et messagerie.
+- Cinq services séparés : passerelle, authentification, jeu, social et fichiers.
+
+**Ma part :** l'interface mobile (navigation, écrans de jeu, profil, tutoriel, notifications), l'application Android avec Capacitor, l'animation du laser, les quêtes et les niveaux du profil, le chat intégré aux parties.
+
+<p align="right"><a href="#sommaire">↑ Retour au sommaire</a></p>
+
+---
+
+<a name="cantec"></a>
+
+## 🎵 Cantec
+
+`TypeScript` `Node.js` `WebSocket` · *2026 · en équipe de 4*
+
+**Faire de la musique à plusieurs autour d'une table tactile, sans savoir jouer d'un instrument.** Une seule gamme et un tempo commun : tout sonne juste.
+
+<img src="assets/cantec-table.jpg" alt="Table Cantec : quatre boucles rythmiques circulaires, deux zones mélodiques et le bouton de tempo au centre" width="100%">
+
+<p align="center">
+  <img src="assets/cantec-telephone.jpg" alt="Téléphone d'un joueur : six pads de percussion colorés" width="27%">
+  <img src="assets/cantec-regie.jpg" alt="Tablette du professeur : démarrer, figer la table, tempo, volume et liste des boucles" width="68%">
+</p>
+<p align="center"><em>Le téléphone d'un joueur et la tablette du professeur</em></p>
+
+```mermaid
+flowchart LR
+    T["📱 Téléphones<br/>percussions et effets"] --> S["Serveur local<br/>sans Internet"]
+    Tb["Table tactile<br/>boucles et mélodies"] <--> S
+    R["Tablette<br/>le professeur guide"] --> S
+```
+
+**Des choix d'interaction**
+- Aucune inscription : on scanne un QR code, on choisit une couleur et on joue.
+- Créer ou effacer une boucle demande plusieurs mains, contre les erreurs et pour faire collaborer.
+- La table se lit de tous les côtés.
+- Premiers tests par la méthode du Magicien d'Oz.
+
+**Ma part :** le pavé de percussions sur téléphone, le parcours de leçon sur la table, les retours visuels sous les mains et le lancement de morceaux depuis la tablette.
+
+<p align="right"><a href="#sommaire">↑ Retour au sommaire</a></p>
+
+---
+
+<a name="alchemy"></a>
+
+## 🥽 Alchemy Lab
+
+`Unity` `C#` `Meta Quest 3` `suivi des mains` · *2026 · en équipe de 3, en cours*
+
+**Un laboratoire de chimie en réalité virtuelle, à mains nues**, pensé pour un espace réel de 2 m × 1 m. On suit un protocole à l'échelle de la paillasse, puis on plonge dans la potion pour manipuler ses molécules atome par atome.
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/alchemy-broyage.jpg" alt="Une main broie la levure dans un mortier, progression à 50 %"></td>
+    <td width="50%"><img src="assets/alchemy-chauffe.jpg" alt="Une fiole chauffe sur un brûleur, température affichée à 93 degrés"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Broyer</sub></td>
+    <td align="center"><sub>Chauffer</sub></td>
+  </tr>
+  <tr>
+    <td><img src="assets/alchemy-verser.jpg" alt="Une main verse de l'eau oxygénée dans une fiole"></td>
+    <td><img src="assets/alchemy-molecules.jpg" alt="Scène microscopique : molécules d'eau à assembler, avec l'objectif affiché et les outils"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Verser</sub></td>
+    <td align="center"><sub>Plonger dans la molécule</sub></td>
+  </tr>
+</table>
+
+**Ma part :** les postes de travail et leurs gestes (remuer en cercles, broyer, chauffer).
+
+<p align="right"><a href="#sommaire">↑ Retour au sommaire</a></p>
+
+---
+
+<a name="football"></a>
+
+## ⚽ Analyse vidéo de matchs de football
+
+`Python` `YOLOv8` `OpenCV` `ByteTrack` · *Grenade, 2026 · en équipe de 4*
 
 **À partir d'une simple retransmission télé, retrouver où se trouve chaque joueur sur le terrain.**
 
-<img src="assets/football-minimap.jpg" alt="Image d'un match avec les joueurs encadrés par équipe, à côté d'une vue du terrain de dessus où chaque joueur est un point de couleur" width="100%">
+<img src="assets/football-suivi.gif" alt="Animation : les joueurs sont encadrés par équipe et suivis, pendant que leurs positions bougent sur une vue du terrain de dessus" width="100%">
 
 1. **Détecter** joueurs, gardiens, arbitres et ballon (YOLOv8m)
 2. **Suivre** chacun d'une image à l'autre (ByteTrack)
@@ -73,7 +214,34 @@ flowchart LR
 | Faster R-CNN | 0,75 | 8 |
 | SSD | 0,27 | 56 |
 
-### 🏔️ Détecteur de victimes d'avalanche · *Arduino · 2023*
+<p align="right"><a href="#sommaire">↑ Retour au sommaire</a></p>
+
+---
+
+<a name="dataviz"></a>
+
+## 📊 Visualisation de données : l'Atlas du terrorisme
+
+`TypeScript` `D3.js` `Vite` · *2026 · en équipe de 4* · [voir le code](https://github.com/raph0603/data-visu-GTD)
+
+**Explorer 181 691 attentats de la Global Terrorism Database** en répondant à trois questions : où, comment, qui ?
+
+<p align="center">
+  <img src="assets/gtd-carte-monde.png" alt="Globe avec carte de chaleur des incidents, classement des cinq premiers pays et frise temporelle" width="49%">
+  <img src="assets/gtd-carte-pays.png" alt="Zoom sur l'Irak : couleurs des organisations et classement des groupes" width="49%">
+</p>
+
+**Ma part :** l'interface commune aux trois vues (mise en page adaptée à la fenêtre, barre de contexte, frise temporelle), la navigation au clavier entre les incidents de la carte, et la mise en page des vues flux et classement.
+
+<p align="right"><a href="#sommaire">↑ Retour au sommaire</a></p>
+
+---
+
+<a name="dva"></a>
+
+## 🏔️ Détecteur de victimes d'avalanche
+
+`Arduino` · *2023*
 
 **Retrouver une personne qu'on ne voit pas, guidé par le son.** Un prototype de DVA construit sur Arduino : chaque boîtier envoie sa position au téléphone et peut passer d'**émetteur** à **détecteur**.
 
@@ -84,17 +252,11 @@ flowchart LR
     D -- position --> T["Téléphone"]
 ```
 
-### ⚗️ Alchemy Lab · *Unity, Meta Quest 3 · 2026, à 3, en cours*
+<p align="right"><a href="#sommaire">↑ Retour au sommaire</a></p>
 
-**Un laboratoire de chimie en réalité virtuelle, à mains nues**, pensé pour un espace réel de 2 m × 1 m. Le principe : suivre un protocole à l'échelle de la paillasse, puis plonger dans la potion pour construire sa molécule atome par atome.
+---
 
-```mermaid
-flowchart LR
-    P["Protocole à suivre"] --> Ma["Scène macro<br/>broyer, chauffer, verser, mélanger"]
-    Ma --> Mi["Scène micro<br/>assembler la molécule"]
-```
-
-**Ma part :** les postes de travail et leurs gestes (remuer en cercles, broyer, chauffer).
+<a name="recherche"></a>
 
 ## 🔬 Recherche et expérience
 
@@ -105,6 +267,8 @@ flowchart LR
 - **Thales Alenia Space, Cannes** · *juillet 2023* · stage : banc de test solaire
 - **McDonald's** · *2024 – 2025* · employé polyvalent, travail en équipe
 
+<a name="competences"></a>
+
 ## 🛠️ Compétences
 
 | | |
@@ -113,9 +277,11 @@ flowchart LR
 | **IHM** | Maquettes, personas, tests utilisateurs, audit |
 | **Accessibilité** | Jeu audio, lecteur d'écran, retour haptique |
 | **IA et vision** | Python, PyTorch, YOLOv8, OpenCV, pandas |
-| **Web et mobile** | TypeScript, JavaScript, Node.js, D3.js, HTML, CSS, Flutter |
+| **Web et mobile** | TypeScript, JavaScript, Node.js, D3.js, HTML, CSS, Flutter, Capacitor |
 | **Embarqué et systèmes** | Arduino, ROS, Linux, C |
 | **Outils** | Git, Docker, Blender, Android Studio |
+
+<a name="international"></a>
 
 ## 🌍 À l'international
 
@@ -126,6 +292,8 @@ flowchart LR
 
 **Langues :** français (maternelle) · anglais B2, TOEIC 880 · espagnol B1 · japonais et chinois (notions)
 
+<a name="art"></a>
+
 ## 🎨 Côté artistique
 
 Dessin, photo et vidéo, animation.
@@ -134,6 +302,8 @@ Dessin, photo et vidéo, animation.
 
 <img src="assets/concours-photo-polytech-2026.jpg" alt="Silhouette de dos, bras ouverts, face à un grand amas de drapeaux de prières à Yushu" width="640">
 
+<a name="formation"></a>
+
 ## 🎓 Formation
 
 - **Polytech Nice Sophia**, ingénieur informatique · *2024 – 2027* · majeure IHM, Licence 3 Sciences et Technologies
@@ -141,3 +311,5 @@ Dessin, photo et vidéo, animation.
 - **Lycée Raynouard**, Bac mention Très Bien (17,53/20) · *2022*
 
 **Et aussi :** trail (GR20, 2024), karaté (ceinture noire, 11 ans), permis B.
+
+<p align="right"><a href="#sommaire">↑ Retour au sommaire</a></p>
