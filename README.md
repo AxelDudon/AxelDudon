@@ -2,6 +2,8 @@
 
 ### IHM · Applications web et mobiles · Réalité virtuelle et augmentée · Accessibilité
 
+🇬🇧 [English version](https://github.com/AxelDudon/AxelDudon/blob/main/README.en.md)
+
 Élève ingénieur en 5ᵉ année à Polytech Nice Sophia (majeure IHM). Je conçois et développe des **sites web, des applications mobiles**, des expériences en réalité virtuelle et des jeux. Certains de ces projets sont pensés en priorité pour les personnes en situation de handicap.
 
 **🔎 Je cherche un stage de fin d'études de 6 mois, à partir de mars 2027.**
